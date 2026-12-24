@@ -9,3 +9,4 @@ def fibonacci(limit):
     print()
 
 fibonacci(100)
+import numpy as np
