@@ -12,3 +12,4 @@ fibonacci(100)
 import numpy as np
 a, b = b, a + b
 a=b
+a
