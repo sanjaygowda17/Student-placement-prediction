@@ -11,3 +11,4 @@ def fibonacci(limit):
 fibonacci(100)
 import numpy as np
 a, b = b, a + b + c
+a,b,c
